@@ -1,0 +1,7 @@
+langchain-cohere
+langchain
+langchain-community
+langchain-text-splitters
+pdfminer.six
+chromadb
+pydantic
